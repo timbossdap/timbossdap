@@ -4,7 +4,6 @@
 
 <div align="center">
 
-<table>
 <tr>
 <td align="center">
 
@@ -36,6 +35,10 @@
 🌌 **[Universal-Package-Permission-Manager](https://github.com/timbossdap/Universal-Package-Permission-Manager)**
 
 > Hoping to bring permission viewing and management for Flatpak, Snap, AppImage, native packages, and more into one unified application.
+
+__Kaerenai__. a Visual Novel with an experience never seen before coming soon👀
+
+> Featuring a brand new story and many other new concepts!
 
 <p align="center">୨୧ ───────────── ✦ ───────────────────────────────────── ✦ ───────────── ୨୧</p>
 
